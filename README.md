@@ -6,7 +6,7 @@
   <i>Building little things with big dreams. ☁️</i>
 </p>
 
-## 🍓 Projects
+## Projects
 
 <table>
   <tr>
