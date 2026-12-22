@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <i>Building little things with big dreams. ☁️</i>
+  <i>Building little things with big dreams. </i>
 </p>
 
 ## Projects
