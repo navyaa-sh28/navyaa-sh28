@@ -39,7 +39,7 @@
   </tr>
 </table>
 
-## 💻 Tech Stack & Tools
+## Tech Stack & Tools
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=cpp,python,html,css,javascript,react,git,github,vscode&theme=light" alt="Tech Stack"/>
@@ -54,7 +54,7 @@
   <img src="https://img.shields.io/badge/Supabase-FFF0E8?style=flat-square&logo=supabase&logoColor=B85C68" alt="Supabase"/>
 </p>
 
-## 📊 GitHub Stats
+## GitHub Stats
 
 <p align="center">
   <picture>
